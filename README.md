@@ -1,1 +1,2 @@
 # maven-inheritance
+# maven-inheritance
